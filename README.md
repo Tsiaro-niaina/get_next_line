@@ -1,5 +1,3 @@
-*This project has been created as part of the 42 curriculum by rmandimb.*
-
 # Get_next_line
 
 **A C function that reads a line from a file descriptor, one line at a time.**
@@ -195,6 +193,6 @@ Why This Works
 - **Correct**: Includes \n except on last line without one
 - **Clean**: Separates concerns into logical functions
 - **The magic**: The static keyword makes remain survive between function calls, acting as a memory of what we've read but not yet returned.
+
 ## AUTHOR
-rmandimb
-Student at 42 school.
+Tsiaroniaina Randy
